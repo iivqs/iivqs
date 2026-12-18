@@ -1,56 +1,57 @@
-# Abdullah Almohsen
+# Abdullah Almohsen — Junior Penetration Tester
 
-Cybersecurity practitioner focused on offensive security, SOC operations, and building tools that automate security workflows. Currently working toward CRTP (Active Directory attacks & defense) after earning my eJPT certification.
+I help organizations find the gaps an attacker would exploit — and explain them in language both engineers and decision-makers can act on.
 
-I document everything I learn — writeups, tools, and lab work — because understanding how attacks work is how you build real defenses.
+**eJPTv2 · CompTIA Security+ · MIS graduate · Riyadh, Saudi Arabia**
+
+---
+
+## The thread
+
+I've always been drawn to how systems are built, and where they break.
+
+- **Built them** — MIS graduate; built a Django evaluation system with role-based access control and a Django phishing detection tool.
+- **Ran them** — IT & Network Support Intern on a classified military network (Cisco, segmentation, access control).
+- **Broke them** — eJPTv2 and hands-on labs: recon → enumeration → exploitation → privilege escalation → pivoting.
+
+Next focus: Active Directory and internal network attacks.
+
+---
+
+## Proof of work
+
+| Repo | What it shows |
+|------|---------------|
+| [Ethical-SQLi-Lab](https://github.com/iivqs/Ethical-SQLi-Lab) | Manual SQL injection with Burp Repeater — authentication bypass, impact and remediation |
+| [Burp-Intruder-BruteForce-Lab](https://github.com/iivqs/Burp-Intruder-BruteForce-Lab) | Credential brute force with Burp Intruder — spotting the hit by response length, plus remediation |
+| [PortSwigger-Labs-Writeups](https://github.com/iivqs/PortSwigger-Labs-Writeups) | Web Security Academy writeups — payloads, Burp screenshots and fixes |
+| [SMB-ENUM-Automation](https://github.com/iivqs/SMB-ENUM-Automation) | Python tool that automates SMB enumeration and MS17-010 detection through Metasploit |
+| [CTF-Writeups](https://github.com/iivqs/CTF-Writeups) | Network forensics — reconstructing HTTP streams from a PCAP in Wireshark |
+| [arabic-phishing-detector](https://github.com/iivqs/arabic-phishing-detector) | Django tool with 12 explainable checks for phishing that impersonates Saudi & Gulf brands — knowing the attacker's tricks well enough to detect them |
+
+---
+
+## Toolkit
+
+| Area | Tools & Techniques |
+|------|--------------------|
+| Web App Testing | Burp Suite (Proxy, Repeater, Intruder), SQL injection, directory traversal, authentication flaws, OWASP Top 10 |
+| Network & Host | Nmap, Metasploit, Hydra, Netcat, SMB enumeration, privilege escalation, pivoting |
+| Traffic Analysis | Wireshark, PCAP analysis |
+| Scripting | Python, Bash, Django |
+| Platforms | Kali Linux, PortSwigger Web Security Academy, TryHackMe, INE |
 
 ---
 
 ## Certifications
 
-- eJPT — eLearnSecurity Junior Penetration Tester
-- CRTP — In Progress (Certified Red Team Professional)
-
----
-
-## What I Work On
-
-**Security Labs & Writeups**
-Hands-on practice through PortSwigger Web Security Academy, CTF challenges, and self-built labs. I document each exercise with full methodology, payloads used, and remediation notes.
-
-**Security Tools**
-Python scripts that automate real tasks — SMB enumeration, network scanning, log parsing. Built to solve actual problems, not just for show.
-
-**Software Projects**
-I also build full-stack applications. Notable work includes an AI-powered job application automation system and a Django SaaS platform for automated business report generation.
-
----
-
-## Technical Skills
-
-| Area | Tools & Technologies |
-|------|---------------------|
-| Penetration Testing | Burp Suite, Metasploit, Nmap, Wireshark |
-| Web Security | SQLi, Directory Traversal, Brute Force, OWASP Top 10 |
-| Network Security | SMB enumeration, traffic analysis, PCAP analysis |
-| Active Directory | Kerberoasting, Pass-the-Hash, lateral movement (learning) |
-| Programming | Python, Django, JavaScript, Bash |
-| Platforms | Kali Linux, CTF Academy, PortSwigger Web Security Academy |
-
----
-
-## Repos
-
-| Repo | What it is |
-|------|------------|
-| [PortSwigger-Labs-Writeups](https://github.com/iivqs/PortSwigger-Labs-Writeups) | Step-by-step writeups for Web Security Academy labs |
-| [Ethical-SQLi-Lab](https://github.com/iivqs/Ethical-SQLi-Lab) | Manual SQL injection via Burp Repeater — auth bypass walkthrough |
-| [Burp-Intruder-BruteForce-Lab](https://github.com/iivqs/Burp-Intruder-BruteForce-Lab) | Credential brute force with Burp Intruder — no lockout exploitation |
-| [SMB-ENUM-Automation](https://github.com/iivqs/SMB-ENUM-Automation) | Python tool for SMB scanning via Metasploit — version, shares, EternalBlue |
-| [CTF-Writeups](https://github.com/iivqs/CTF-Writeups) | CTF challenge writeups — network forensics, Wireshark PCAP analysis |
+- **eJPTv2** — Junior Penetration Tester (INE Security)
+- **CompTIA Security+**
 
 ---
 
 ## Contact
 
-abdullah.fh.almohsen@gmail.com
+[LinkedIn](https://www.linkedin.com/in/abdullah-almohsen-me) · abdullah.fh.almohsen@gmail.com
+
+*All testing shown here was done on intentionally vulnerable, authorized lab environments.*
